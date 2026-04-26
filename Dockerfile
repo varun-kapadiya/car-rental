@@ -1,4 +1,5 @@
-FROM openjdk:17-jdk-alpine as builder
+#FROM openjdk:17-jdk-alpine as builder
+FROM eclipse-temurin:17-jdk AS builder
 WORKDIR application
 ARG JAR_FILE=target/*.jar
 COPY ${JAR_FILE} application.jar
